@@ -1,0 +1,6 @@
+Current Weather | City: Lahore | Temp: 23.000000 | Humidity: 23
+Forecast Weather | City: Lahore | Temp: 34.000000 | Days: 12
+CURRENT | Lahore | Temp=30.000000 | Humidity=5.000000 | Wind=4.000000
+FORECAST | Karachi | Temp=28.000000 | Days=6 | Rainfall=4.000000
+CURRENT | Lahore | Temp=30.000000 | Humidity=5.000000 | Wind=4.000000
+FORECAST | Karachi | Temp=22.000000 | Days=2 | Rainfall=2.000000
